@@ -1,6 +1,6 @@
 cask "claude-graft" do
-  version "2.3.1"
-  sha256 "38b338dda67ccac5318d35fd295fd66ed786b8f4c2e5e98d498a290449f15cb3"
+  version "2.3.2"
+  sha256 "c43c9a3f15f66f3999d5dc0a83433d32c44498a0aee47cf0620405fb68d5ace5"
 
   url "https://github.com/aaditya-v-more/claude-graft/releases/download/v#{version}/ClaudeGraft-#{version}.dmg"
   name "Claude Graft"
